@@ -1,0 +1,18 @@
+====================================
+ ADYAR RIVER CUBESAT POWER ANALYSIS
+====================================
+Average solar power: 14.00 W
+Daily sunlight: 14.93 hours
+Daily solar energy: 209.09 Wh
+Continuous power consumption: 2.10 W
+Daily base energy: 50.40 Wh
+Camera energy: 0.76 Wh
+S-band transmission energy: 1.35 Wh
+Total daily energy: 52.52 Wh
+Energy with 20% margin: 63.02 Wh
+Eclipse energy required: 1.25 Wh
+Maximum permitted battery discharge: 8.00 Wh
+------------------------------------
+ECLIPSE BATTERY CHECK: PASS
+DAILY ENERGY CHECK: PASS
+====================================

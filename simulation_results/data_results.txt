@@ -1,0 +1,12 @@
+====================================
+ ADYAR RIVER CUBESAT DATA ANALYSIS
+====================================
+Images generated per day: 15.24
+Daily data generated: 152.40 MB
+Usable ground station time: 24.00 minutes
+S-band data rate: 2.00 Mbps
+Daily transmission capacity: 360.00 MB
+Required transmission time: 10.16 minutes
+------------------------------------
+DATA TRANSMISSION CHECK: PASS
+====================================

@@ -1,0 +1,10 @@
+====================================
+ ADYAR RIVER CUBESAT ORBIT ANALYSIS
+====================================
+Orbital altitude: 500 km
+Orbital radius: 6871 km
+Orbital velocity: 7.62 km/s
+Orbital period: 94.47 minutes
+Orbits per day: 15.24
+Maximum eclipse: 35.69 minutes
+====================================

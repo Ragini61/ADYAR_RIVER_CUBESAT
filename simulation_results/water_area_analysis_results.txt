@@ -1,0 +1,8 @@
+====================================
+ WATER AREA ANALYSIS
+====================================
+Average water area: 0.1942 km²
+Minimum water area: 0.1550 km²
+Maximum water area: 0.2400 km²
+Change from first to last: 14.29%
+====================================
